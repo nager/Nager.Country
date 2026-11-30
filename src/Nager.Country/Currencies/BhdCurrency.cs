@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Bahraini dinar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 3;
     }
 }

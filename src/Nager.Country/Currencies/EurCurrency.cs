@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Euro";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Indian Rupee";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Cape Verdean escudo";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

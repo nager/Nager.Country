@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Costa Rican colon";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

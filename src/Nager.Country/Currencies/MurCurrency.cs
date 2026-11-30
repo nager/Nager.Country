@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Mauritian rupee";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

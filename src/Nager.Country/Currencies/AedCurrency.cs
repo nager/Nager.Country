@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "United Arab Emirates dirham";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

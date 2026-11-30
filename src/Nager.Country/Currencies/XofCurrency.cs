@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "West African CFA Franc";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

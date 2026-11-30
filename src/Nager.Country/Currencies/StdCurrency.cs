@@ -25,5 +25,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "São Tomé and Príncipe dobra";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

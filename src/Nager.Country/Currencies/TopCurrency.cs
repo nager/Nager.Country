@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Tongan paʻanga";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

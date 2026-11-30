@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Bhutanese ngultrum";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

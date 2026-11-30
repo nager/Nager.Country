@@ -25,5 +25,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Venezuelan bolívar fuerte";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

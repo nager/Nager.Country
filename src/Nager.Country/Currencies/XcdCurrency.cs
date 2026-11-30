@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "East Caribbean Dollar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

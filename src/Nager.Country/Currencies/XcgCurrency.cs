@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Caribbean guilder";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

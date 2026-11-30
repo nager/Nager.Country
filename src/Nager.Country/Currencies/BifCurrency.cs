@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Burundian franc";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

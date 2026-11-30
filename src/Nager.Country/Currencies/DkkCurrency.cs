@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Danish krone";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

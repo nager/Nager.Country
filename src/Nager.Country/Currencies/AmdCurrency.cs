@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Armenian dram";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

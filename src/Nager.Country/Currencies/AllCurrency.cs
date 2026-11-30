@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Albanian lek";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

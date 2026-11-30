@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Zimbabwe Gold";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

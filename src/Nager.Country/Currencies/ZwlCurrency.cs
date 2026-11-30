@@ -25,5 +25,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Zimbabwean dollar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

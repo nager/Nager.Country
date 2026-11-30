@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Czech koruna";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

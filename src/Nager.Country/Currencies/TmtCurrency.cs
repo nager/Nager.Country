@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Turkmenistani Manat";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

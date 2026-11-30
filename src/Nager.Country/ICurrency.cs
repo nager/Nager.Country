@@ -35,5 +35,10 @@
         /// Name
         /// </summary>
         string Name { get; }
+
+        /// <summary>
+        /// Number of minor unit digits (ISO 4217 exponent), e.g. 2 for USD, 0 for JPY, 3 for KWD
+        /// </summary>
+        int DecimalDigits { get; }
     }
 }

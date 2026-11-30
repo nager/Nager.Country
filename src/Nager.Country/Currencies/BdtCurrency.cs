@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Bangladeshi taka";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Guinean franc";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

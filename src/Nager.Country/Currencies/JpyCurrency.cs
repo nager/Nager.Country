@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Japanese Yen";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

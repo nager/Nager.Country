@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Brunei dollar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }
