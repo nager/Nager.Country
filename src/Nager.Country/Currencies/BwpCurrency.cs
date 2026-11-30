@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Botswana pula";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

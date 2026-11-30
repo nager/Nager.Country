@@ -25,5 +25,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Mauritanian ouguiya";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

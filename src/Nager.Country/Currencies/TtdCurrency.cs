@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Trinidad and Tobago Dollar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

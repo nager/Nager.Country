@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Bosnia and Herzegovina convertible mark";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

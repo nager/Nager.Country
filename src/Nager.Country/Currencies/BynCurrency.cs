@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Belarusian ruble";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

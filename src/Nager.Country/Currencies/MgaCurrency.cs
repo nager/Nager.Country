@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Malagasy ariary";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

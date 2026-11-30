@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Afghan afghani";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Egyptian pound";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

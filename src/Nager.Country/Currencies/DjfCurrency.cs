@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Djiboutian franc";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

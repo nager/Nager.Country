@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Bolivian Mvdol (funds code)";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

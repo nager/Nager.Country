@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Belize dollar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

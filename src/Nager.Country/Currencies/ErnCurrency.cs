@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Eritrean nakfa";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Ethiopian birr";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

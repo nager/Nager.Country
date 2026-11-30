@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Gambian dalasi";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

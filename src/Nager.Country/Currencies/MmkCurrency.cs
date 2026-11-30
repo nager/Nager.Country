@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Myanmar Kyat";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

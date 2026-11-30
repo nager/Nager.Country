@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Azerbaijani manat";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

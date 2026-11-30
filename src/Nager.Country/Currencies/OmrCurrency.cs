@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Omani Rial";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 3;
     }
 }

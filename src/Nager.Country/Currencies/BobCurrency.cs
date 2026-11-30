@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Bolivian boliviano";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

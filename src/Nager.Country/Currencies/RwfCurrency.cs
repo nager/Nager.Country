@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Rwandan Franc";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Dominican peso";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

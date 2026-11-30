@@ -25,5 +25,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Bulgarian lev";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

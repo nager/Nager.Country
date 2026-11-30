@@ -25,5 +25,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Sierra Leonean leone";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

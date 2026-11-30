@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Cuban peso";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

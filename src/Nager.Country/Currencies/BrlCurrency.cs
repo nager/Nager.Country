@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Brazilian real";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

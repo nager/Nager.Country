@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Uzbekistani Som";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

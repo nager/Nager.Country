@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Angolan kwanza";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

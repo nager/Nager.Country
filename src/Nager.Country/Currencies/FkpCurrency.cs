@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Falkland Islands pound";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

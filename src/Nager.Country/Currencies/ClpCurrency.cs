@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Chilean peso";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 0;
     }
 }

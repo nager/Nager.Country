@@ -22,5 +22,8 @@
 
         /// <inheritdoc/>
         public string Name => "Argentine peso";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 2;
     }
 }

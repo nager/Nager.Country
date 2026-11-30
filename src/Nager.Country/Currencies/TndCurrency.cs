@@ -22,5 +22,8 @@ namespace Nager.Country.Currencies
 
         /// <inheritdoc/>
         public string Name => "Tunisian Dinar";
+
+        /// <inheritdoc/>
+        public int DecimalDigits => 3;
     }
 }
