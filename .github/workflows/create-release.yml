@@ -1,37 +1,117 @@
-name: Create GitHub Release
+name: Release
 
 on:
   push:
     tags:
       - 'v*.*.*'
 
+permissions:
+  contents: read
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+  DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
+
 jobs:
-  build:
-    name: Create release
-    runs-on: windows-latest
+  nuget:
+    name: Build, Test & Publish NuGet packages
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    permissions:
+      contents: read
+      id-token: write
+
+    defaults:
+      run:
+        working-directory: src
 
     steps:
     - uses: actions/checkout@v6
-    - name: Setup .NET
+
+    - name: Setup .NET 10.0
       uses: actions/setup-dotnet@v5
       with:
         dotnet-version: 10.0.x
-    - name: Install project dependencies
-      working-directory: ./src
-      run: dotnet restore
-    - name: Build
-      working-directory: ./src
-      run: dotnet build Nager.Country.Export/Nager.Country.Export.csproj --configuration Release --no-restore --output ${{ runner.temp }}
-    - name: Export Countries
-      shell: pwsh
+
+    - name: Extract version from tag
       run: |
-        cd $env:RUNNER_TEMP
-        ./Nager.Country.Export.exe
-        Compress-Archive -Path export/*.json -DestinationPath countries.zip
+        VERSION="${GITHUB_REF_NAME#v}"
+        if ! [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+          echo "::error::Tag '$GITHUB_REF_NAME' is not a valid version (expected vX.Y.Z or vX.Y.Z-suffix)"
+          exit 1
+        fi
+        echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+        echo "Package version: $VERSION"
+
+    - name: Restore dependencies
+      run: dotnet restore
+
+    - name: Build
+      run: dotnet build --configuration Release --no-restore -p:Version=$VERSION
+
+    - name: Test
+      run: dotnet test --configuration Release --no-build --verbosity minimal
+
+    - name: Build project and generate NuGet package
+      run: |
+        dotnet pack Nager.Country/Nager.Country.csproj --configuration Release --no-build -p:Version=$VERSION --output $GITHUB_WORKSPACE/out
+        dotnet pack Nager.Country.Translation/Nager.Country.Translation.csproj --configuration Release --no-build -p:Version=$VERSION --output $GITHUB_WORKSPACE/out
+
+    - name: Upload NuGet packages as artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: nuget-packages
+        path: ${{ github.workspace }}/out/*.nupkg
+
+    - name: NuGet login
+      uses: NuGet/login@v1
+      id: login
+      with:
+        user: ${{ secrets.NUGET_USER }}
+
+    - name: Push NuGet package
+      working-directory: ${{ github.workspace }}/out
+      run: dotnet nuget push "*.nupkg" --source https://api.nuget.org/v3/index.json --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --skip-duplicate --no-symbols
+
+  export:
+    name: Export countries and attach to release
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    permissions:
+      contents: write
+
+    steps:
+    - uses: actions/checkout@v6
+
+    - name: Setup .NET 10.0
+      uses: actions/setup-dotnet@v5
+      with:
+        dotnet-version: 10.0.x
+
+    - name: Restore dependencies
+      working-directory: src
+      run: dotnet restore Nager.Country.Export/Nager.Country.Export.csproj
+
+    - name: Build
+      working-directory: src
+      run: dotnet build Nager.Country.Export/Nager.Country.Export.csproj --configuration Release --no-restore --output ${{ runner.temp }}/export-tool
+
+    - name: Export Countries
+      working-directory: ${{ runner.temp }}
+      run: |
+        dotnet export-tool/Nager.Country.Export.dll
+        cd export
+        zip -q ../countries.zip *.json
+
     - name: Upload binaries to release
       uses: svenstaro/upload-release-action@v2
       with:
-        repo_name: nager/Nager.Country
+        repo_name: ${{ github.repository }}
         repo_token: ${{ secrets.GITHUB_TOKEN }}
         file: ${{ runner.temp }}/countries.zip
         asset_name: countries.zip
@@ -42,6 +122,7 @@ jobs:
           A new version of the JSON Country Dataset is now available
           - Country Names
             - Common name
+            - Slug
             - Official name
             - Native name
             - Translations into multiple languages
