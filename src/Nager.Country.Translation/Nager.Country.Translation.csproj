@@ -3,7 +3,7 @@
   <PropertyGroup>
     <Authors>Tino Hager</Authors>
     <Company>nager.at</Company>
-    <Description>Get country translations and language translations for Nager.Country</Description>
+    <Description>Translations for Nager.Country: names of 250 countries and territories in 49 languages, names of 184 ISO 639-1 languages, lookup of a country by its localized name and translation via CultureInfo with fallback language. Compiled into the assembly, no web requests.</Description>
 
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
@@ -13,10 +13,11 @@
     <Nullable>enable</Nullable>
 
     <PackageIcon>icon.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReleaseNotes></PackageReleaseNotes>
     <PackageProjectUrl>https://github.com/nager/Nager.Country</PackageProjectUrl>
-    <PackageTags>Country CountryInfo ISO3166 ISO-3166-1_Alpha2 ISO-3166-1_Alpha3 ISO639 ISO-639-1 globalization localization</PackageTags>
+    <PackageTags>country countries translation localization i18n country-names language-names iso3166 iso639 iso-639-1 globalization</PackageTags>
 
     <RepositoryUrl>https://github.com/nager/Nager.Country</RepositoryUrl>    
 
@@ -28,15 +29,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="..\..\LICENSE.md" Pack="true" PackagePath="LICENSE.md" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="..\..\doc\icon.png">
-      <Pack>true</Pack>
-      <Visible>false</Visible>
-      <PackagePath></PackagePath>
-    </None>
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <None Include="../../doc/icon.png" Pack="true" PackagePath="/" Visible="false" />
   </ItemGroup>
 
 </Project>

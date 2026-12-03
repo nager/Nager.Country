@@ -3,7 +3,7 @@
   <PropertyGroup>
     <Authors>Tino Hager</Authors>
     <Company>nager.at</Company>
-    <Description>Get Worldwide country informations and border information</Description>
+    <Description>Country data for .NET: ISO 3166-1 alpha-2, alpha-3 and numeric codes, common, official and native names, region and subregion, neighboring countries, ISO 4217 currencies, top-level domains and calling codes for 250 countries and territories. Strongly typed, compiled into the assembly, no web requests. Country names in 49 languages are available in Nager.Country.Translation.</Description>
 
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
@@ -17,7 +17,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageReleaseNotes></PackageReleaseNotes>
     <PackageProjectUrl>https://github.com/nager/Nager.Country</PackageProjectUrl>
-    <PackageTags>Country CountryInfo ISO3166 ISO-3166-1_Alpha2 ISO-3166-1_Alpha3 ISO639 ISO-639-1 globalization localization</PackageTags>
+    <PackageTags>country countries country-codes iso3166 iso-3166-1 alpha2 alpha3 iso4217 currency currencies tld calling-code region borders geography</PackageTags>
 
     <RepositoryUrl>https://github.com/nager/Nager.Country</RepositoryUrl>
 
@@ -25,12 +25,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="..\..\LICENSE.md" Pack="true" PackagePath="LICENSE.md" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Content Include="readme.txt" Pack="true" PackagePath="\" />
-    <None Include="..\..\doc\README.md" Pack="true" PackagePath="\" />
-    <None Include="..\..\doc\icon.png" Pack="true" PackagePath="" Visible="false" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <None Include="readme.txt" Pack="true" PackagePath="/" />
+    <None Include="../../doc/icon.png" Pack="true" PackagePath="/" Visible="false" />
   </ItemGroup>
 </Project>
