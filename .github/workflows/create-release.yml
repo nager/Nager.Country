@@ -117,21 +117,3 @@ jobs:
         asset_name: countries.zip
         tag: ${{ github.ref_name }}
         overwrite: true
-        body: |
-          # New Release of Nager.Country
-          A new version of the JSON Country Dataset is now available
-          - Country Names
-            - Common name
-            - Slug
-            - Official name
-            - Native name
-            - Translations into multiple languages
-          - Country Codes
-            - ISO Alpha-2 code
-            - ISO Alpha-3 code
-            - Numeric ISO code
-          - Top-Level Domains
-          - Geographical Classification
-          - Bordering Countries
-          - Currencies
-          - Calling Codes
